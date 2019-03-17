@@ -27,6 +27,15 @@ https://github.com/Merck/Halyard
 
 ---
 
+### SANSA-Stack
+
+http://sansa-stack.net/
+
+https://github.com/SANSA-Stack/SANSA-DataLake
+
+
+---
+
 ### Ostrich
 
 Temporal querying, using HDT and supporting SPARQL.
