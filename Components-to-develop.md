@@ -44,16 +44,11 @@ https://github.com/rdfostrich/ostrich/
 
 ---
 
-## SPARQL Graphs
-
-### YASGUI
-
-SPARQL UI. NOT WORKING
-
-https://github.com/OpenTriply/YASGUI.server
+### Trifid
 
 ```shell
-docker run -it --rm --name yasgui -p 4545:4545 yasgui
+docker pull zazuko/trifid
+docker run -ti -p 8080:8080 zazuko/trifid --sparql-endpoint-url http://dbpedia.org/sparql
 ```
 
 ---
