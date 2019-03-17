@@ -1,5 +1,5 @@
 
-# Data processing components
+# Data processing modules
 
 ### Argo
 
@@ -15,7 +15,7 @@ https://github.com/argoproj/argo/
 
 ---
 
-# Services components
+# Services modules
 
 ## Triplestores
 
