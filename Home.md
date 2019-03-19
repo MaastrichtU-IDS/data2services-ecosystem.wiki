@@ -1,6 +1,15 @@
 Welcome to the data2services-ecosystem wiki! You will find documentation related to the Data2Services ecosystem.
 
-## Docker issue
+## Git issues
+
+Fix newlines issues for Windows 
+
+```shell
+# WARNING: fix newlines bug on Windows 
+git config --global core.autocrlf false
+```
+
+## Docker issues
 
 [Docker](https://docs.docker.com/install/) is required to run the pipeline.
 
