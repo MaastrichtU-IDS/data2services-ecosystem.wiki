@@ -53,6 +53,17 @@ docker run -ti -p 8080:8080 zazuko/trifid --sparql-endpoint-url http://dbpedia.o
 
 ---
 
+## [Whyis](https://github.com/tetherless-world/whyis)
+
+[Whyis](http://tetherless-world.github.io/whyis/) is a knowledge graph for [nanopublications](http://nanopub.org/guidelines/working_draft/) publishing, management, and analysis framework.
+
+```shell
+docker pull tetherlessworld/whyis:release
+docker run --publish 5000:5000 -it tetherlessworld/whyis:release
+```
+
+---
+
 ## Property graphs
 
 ### rdf2neo
