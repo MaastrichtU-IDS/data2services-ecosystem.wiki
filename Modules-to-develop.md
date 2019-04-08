@@ -27,6 +27,12 @@ https://github.com/Merck/Halyard
 
 ---
 
+### eBay Beam
+
+Distributed triplestore.
+
+https://github.com/eBay/beam 
+
 ### SANSA-Stack
 
 http://sansa-stack.net/
