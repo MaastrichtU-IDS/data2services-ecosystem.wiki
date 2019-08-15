@@ -34,7 +34,7 @@ docker run -p 3030:3030 \
 
 ---
 
-#### [LODEstar](https://github.com/EBISPOT/lodestar)
+## [LODEstar](https://github.com/EBISPOT/lodestar)
 
 [SPARQL](https://www.w3.org/TR/sparql11-query/) query and URI resolution. Directly from the official GitHub repository (not DockerHub as in the README). 
 
