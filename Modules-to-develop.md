@@ -54,7 +54,7 @@ docker run -ti -p 8080:8080 zazuko/trifid --sparql-endpoint-url http://dbpedia.o
 
 ---
 
-## [Whyis](https://github.com/tetherless-world/whyis)
+### [Whyis](https://github.com/tetherless-world/whyis)
 
 [Whyis](http://tetherless-world.github.io/whyis/) is a knowledge graph for [nanopublications](http://nanopub.org/guidelines/working_draft/) publishing, management, and analysis framework.
 
@@ -67,11 +67,9 @@ docker run --publish 5000:5000 -it tetherlessworld/whyis:release
 
 ## Property graphs
 
-### rdf2neo
+### [rdf2neo](https://github.com/Rothamsted/rdf2neo)
 
 Tools to convert/load RDF into Neo4j.
-
-https://github.com/Rothamsted/rdf2neo
 
 ```shell
 rdf2neo
@@ -79,6 +77,8 @@ rdf2neo
 
 ---
 
-### GraphQL
+### [GraphQL](https://graphql.org/)
 
-Numerous implementations mentioned at W3C Graph Workshop
+Numerous implementations in development.
+* [GraphQL-LD](https://gist.github.com/rubensworks/9d6eccce996317677d71944ed1087ea6) by Ghent University
+* [Querying RDF Graphs with GraphQL](https://www.topquadrant.com/graphql/graphql-queries.html) by TopQuadrant
