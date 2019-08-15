@@ -45,3 +45,4 @@ docker run -d --rm --name lodestar -p 8080:8080 lodestar
 
 * Change SPARQL endpoint before *docker build* in `config-docker/lode.properties`
 * Access at [http://localhost:8080/lodestar](http://localhost:8080/lodestar)
+* See [README](https://github.com/MaastrichtU-IDS/data2services-ecosystem#lodestar) to run using [DockerHub](https://hub.docker.com/r/netresearch/lodestar)
