@@ -46,3 +46,15 @@ docker run -d --rm --name lodestar -p 8080:8080 lodestar
 * Change SPARQL endpoint before *docker build* in `config-docker/lode.properties`
 * Access at [http://localhost:8080/lodestar](http://localhost:8080/lodestar)
 * See [README](https://github.com/MaastrichtU-IDS/data2services-ecosystem#lodestar) to run using [DockerHub](https://hub.docker.com/r/netresearch/lodestar)
+
+---
+
+## [GraphDB](http://graphdb.ontotext.com/)
+
+Run Ontotext GraphDB using official [DockerHub image](https://hub.docker.com/r/ontotext/graphdb/) (require Standard or Enterprise edition license).
+
+```shell
+docker run -p 7200:7200 --name graphdb-ontotext -t ontotext/graphdb:8.11.0-se -Dorg.xml.sax.driver=com.sun.org.apache.xerces.internal.parsers.SAXParser -Djdk.xml.entityExpansionLimit=1000000
+```
+
+* See [README](https://github.com/MaastrichtU-IDS/data2services-ecosystem#graphdb) to build GraphDB Free edition.
