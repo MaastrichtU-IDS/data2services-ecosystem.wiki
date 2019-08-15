@@ -1,11 +1,11 @@
 
 # Data processing modules
 
-### Argo
+### [Argo](https://github.com/argoproj/argo/)
 
-Kubernetes containers workflows orchestrator
+Kubernetes containers workflows orchestrator.
 
-https://github.com/argoproj/argo/
+See [data2services-transform-biolink](https://github.com/MaastrichtU-IDS/data2services-transform-biolink/tree/master/support/argo) for Argo workflow examples to transform structured data to the BioLink RDF model.
 
 * Install Kubernetes: https://kubernetes.io/docs/tasks/tools/install-kubectl/
 
@@ -19,38 +19,33 @@ https://github.com/argoproj/argo/
 
 ## Triplestores
 
-### Halyard
+### [Halyard](https://github.com/Merck/Halyard)
 
-Distributed triplestore.
-
-https://github.com/Merck/Halyard
+Distributed triplestore from Merck.
 
 ---
 
-### eBay Beam
+### [SANSA-Stack](https://github.com/SANSA-Stack/SANSA-DataLake)
 
-Distributed triplestore.
-
-https://github.com/eBay/beam 
-
-### SANSA-Stack
-
-http://sansa-stack.net/
-
-https://github.com/SANSA-Stack/SANSA-DataLake
-
+A semantic Data Lake. http://sansa-stack.net/
 
 ---
 
-### Ostrich
+### [Ostrich](https://github.com/rdfostrich/ostrich/)
 
-Temporal querying, using HDT and supporting SPARQL.
-
-https://github.com/rdfostrich/ostrich/
+Temporal querying, using HDT and supporting SPARQL from Ghent University.
 
 ---
 
-### Trifid
+### [eBay Beam](https://github.com/eBay/beam)
+
+Distributed triplestore from eBay.
+
+---
+
+### [Trifid](https://github.com/zazuko/trifid)
+
+Linked Data Server: YASGUI editor, URI dereferencing, custom HTML render. Available on [DockerHub](https://hub.docker.com/r/zazuko/trifid/)
 
 ```shell
 docker pull zazuko/trifid
