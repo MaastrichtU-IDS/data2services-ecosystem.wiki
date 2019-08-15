@@ -43,17 +43,6 @@ Distributed triplestore from eBay.
 
 ---
 
-### [Trifid](https://github.com/zazuko/trifid)
-
-Linked Data Server: YASGUI editor, URI dereferencing, custom HTML render. Available on [DockerHub](https://hub.docker.com/r/zazuko/trifid/)
-
-```shell
-docker pull zazuko/trifid
-docker run -ti -p 8080:8080 zazuko/trifid --sparql-endpoint-url http://dbpedia.org/sparql
-```
-
----
-
 ### [Whyis](https://github.com/tetherless-world/whyis)
 
 [Whyis](http://tetherless-world.github.io/whyis/) is a knowledge graph for [nanopublications](http://nanopub.org/guidelines/working_draft/) publishing, management, and analysis framework.
